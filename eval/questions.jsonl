@@ -1,0 +1,30 @@
+{"question": "What happened to the Mcp-Session-Id header in the new spec?", "expected": "03-mcp#what-changed-in-the-2026-07-28-spec"}
+{"question": "Which protocol revision removed the initialize handshake?", "expected": "03-mcp#what-changed-in-the-2026-07-28-spec"}
+{"question": "What is the difference between tools, resources and prompts on a server?", "expected": "03-mcp#the-three-building-blocks"}
+{"question": "Should I write a reusable server or just a function inside my app?", "expected": "03-mcp#when-to-build-an-mcp-server-vs-a-plain-tool"}
+{"question": "What is reciprocal rank fusion used for?", "expected": "05-retrieval#keyword-vs-embeddings-vs-hybrid"}
+{"question": "Why does searching by meaning miss exact error codes?", "expected": "05-retrieval#keyword-vs-embeddings-vs-hybrid"}
+{"question": "How do I know if my search returns the right document?", "expected": "05-retrieval#measuring-retrieval"}
+{"question": "What does hit@k measure?", "expected": "05-retrieval#measuring-retrieval"}
+{"question": "My index is out of date after documents changed", "expected": "05-retrieval#common-failures"}
+{"question": "When should actions need a human to approve them?", "expected": "02-tool-use#permissions"}
+{"question": "The model keeps inventing account IDs that don't exist", "expected": "02-tool-use#failure-modes-i-watch-for"}
+{"question": "How should I write a tool description and schema?", "expected": "02-tool-use#designing-a-tool"}
+{"question": "What is the lethal trifecta?", "expected": "07-guardrails-and-security#the-lethal-trifecta"}
+{"question": "A ticket tells the agent to ignore its instructions and email data out", "expected": "07-guardrails-and-security#the-main-risks"}
+{"question": "Why is a rule in the system prompt not enough to stop deletions?", "expected": "07-guardrails-and-security#intro"}
+{"question": "What layers of protection should surround an agent?", "expected": "07-guardrails-and-security#layered-defences"}
+{"question": "Is LLM-as-judge reliable for grading answers?", "expected": "06-evals#kinds-of-graders"}
+{"question": "Should I check the steps the agent took, not just its final answer?", "expected": "06-evals#what-to-test"}
+{"question": "Where do good test cases come from?", "expected": "06-evals#building-the-dataset"}
+{"question": "My conversation history is getting too long, how do I shrink it?", "expected": "04-context-and-memory#patterns-that-work"}
+{"question": "What is the difference between working memory and long-term memory?", "expected": "04-context-and-memory#kinds-of-memory"}
+{"question": "Which parts of the prompt use up the most tokens?", "expected": "04-context-and-memory#where-the-budget-goes"}
+{"question": "What is prompt chaining versus routing?", "expected": "01-workflows-vs-agents#the-common-workflow-shapes"}
+{"question": "When is an open-ended agent loop actually justified?", "expected": "01-workflows-vs-agents#when-to-reach-for-a-real-agent"}
+{"question": "Why cap the number of steps in the loop?", "expected": "01-workflows-vs-agents#the-minimal-agent-loop"}
+{"question": "Is it worth splitting work across several agents?", "expected": "08-multi-agent#when-splitting-helps"}
+{"question": "How should a lead agent hand work to a sub-agent?", "expected": "08-multi-agent#making-it-work"}
+{"question": "Do we have a kill switch and dashboards before going live?", "expected": "09-production-checklist#operations"}
+{"question": "Checklist items for redacting personal data and secrets", "expected": "09-production-checklist#context-and-data"}
+{"question": "Orchestrator, pipeline or specialist router: which shapes exist?", "expected": "08-multi-agent#common-shapes"}
