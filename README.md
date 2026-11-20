@@ -1,5 +1,7 @@
 # rag-playground
 
+[![CI](https://github.com/AmeesAnsari/rag-playground/actions/workflows/ci.yml/badge.svg)](https://github.com/AmeesAnsari/rag-playground/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 A small, readable benchmark of three ways to find the right passage before an LLM answers: **keyword search (BM25)**, **embeddings**, and **hybrid (both, merged with reciprocal rank fusion)**.
 
 Retrieval quality caps answer quality, since the model can't use a passage it was never shown. This repo measures retrieval on its own, with no LLM in the loop, so the numbers reflect the search alone.
